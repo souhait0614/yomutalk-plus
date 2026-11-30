@@ -13,7 +13,7 @@
     "lint:fix": "eslint --cache --fix ."
   },
   "dependencies": {
-    "hono": "4.13.19",
+    "hono": "4.13.23",
     "valibot": "1.5.0"
   },
   "devDependencies": {
