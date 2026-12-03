@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/souhait0614/yomutalk-plus/compare/tts-v1.2.2...tts-v1.3.0) (2026-12-03)
+
+
+### Features
+
+* 読み上げを制御するTTSパッケージを追加 ([6263a77](https://github.com/souhait0614/yomutalk-plus/commit/6263a7732b1a883f257c44c23531607f4cbd3128))
+
+
+### Bug Fixes
+
+* 小説処理・読み上げとCI実行を改善する ([#54](https://github.com/souhait0614/yomutalk-plus/issues/54)) ([4d1fa66](https://github.com/souhait0614/yomutalk-plus/commit/4d1fa661962a4ad2696e5565ce79d08e184b359d))
+
 ## [1.2.1](https://github.com/souhait0614/yomutalk-plus/compare/tts-v1.2.0...tts-v1.2.1) (2026-11-01)
 
 
