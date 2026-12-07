@@ -270,11 +270,11 @@ importers:
         specifier: workspace:*
         version: link:../../packages/tts
       '@tabler/icons-svelte':
-        specifier: 3.53.0
-        version: 3.53.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))
+        specifier: 3.55.0
+        version: 3.55.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))
       '@tanstack/svelte-virtual':
-        specifier: 3.13.54
-        version: 3.13.54(svelte@5.60.2(@typescript-eslint/types@8.74.0))
+        specifier: 3.13.58
+        version: 3.13.58(svelte@5.60.2(@typescript-eslint/types@8.74.0))
       bits-ui:
         specifier: 2.22.0
         version: 2.22.0(@internationalized/date@3.12.4)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)))(svelte@5.60.2(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)))(svelte@5.60.2(@typescript-eslint/types@8.74.0))
@@ -2223,13 +2223,13 @@ packages:
   '@swc/helpers@0.5.24':
     resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
 
-  '@tabler/icons-svelte@3.53.0':
-    resolution: {integrity: sha512-81gVK/WwZTEBVP/Z7VOX/lwgCB4rm/5Yg3d1nWAQn6Rjn87d2qasPzMZ3n66QqOvR/qBzUFiPNaTC4OCO79Tsg==}
+  '@tabler/icons-svelte@3.55.0':
+    resolution: {integrity: sha512-RUl31XyWqzH/o8ye1Me7KqrfeGN66Xd4rckEmPYCLlJqcY6S3V5mpk89JsLvorUhKJrNjp2SSYLckX8IebpCuA==}
     peerDependencies:
       svelte: '>=3 <6 || >=5.0.0-next.0'
 
-  '@tabler/icons@3.53.0':
-    resolution: {integrity: sha512-7V77PESErZob7+Ie4ibDs9tjRoMmZyjr3RpxRK3KLJejwggzxrkhVunbQ7xGYewjwdUyPc6dHpMvvft0prkkzQ==}
+  '@tabler/icons@3.55.0':
+    resolution: {integrity: sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg==}
 
   '@tailwindcss/node@4.3.5':
     resolution: {integrity: sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g==}
@@ -2331,13 +2331,13 @@ packages:
       eslint: '>=9.18.0'
       typescript: '>=5.5.0'
 
-  '@tanstack/svelte-virtual@3.13.54':
-    resolution: {integrity: sha512-SfOW9uly5+NX9PrtWSJ14lrxVH4TuyB6RwogPK9uXHcXD6pKcwp6syolreQZ0srw8p2MLSa5PHsDbeimmJJ6lA==}
+  '@tanstack/svelte-virtual@3.13.58':
+    resolution: {integrity: sha512-c6HStVHxcl0Fe7qw+RSIkeHEqlDYPAu+SJGXKRGzfwYmq6gDF7ORG+Zyen9rMFPPa+3pMbR/DBY658IOPiderg==}
     peerDependencies:
       svelte: ^3.48.0 || ^4.0.0 || ^5.0.0
 
-  '@tanstack/virtual-core@3.19.13':
-    resolution: {integrity: sha512-CyCvMm7m5JuvPW6eMPZkZBZk6diySrlUQNNRpQPiEnh2vakyghx82Hw3wW2THFUsl6xJ6uM4lSUaiA2T0oYW8w==}
+  '@tanstack/virtual-core@3.19.17':
+    resolution: {integrity: sha512-oPqgWxdEaEVPdksi76yQ0IuLWA/mPv/ThES3pbTVicrnHOhDAYJMWOrigfPwgTZO0LrebMM/TEW8/VqZWpNCrw==}
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     resolution: {integrity: sha512-/67zpWDBLV+oYAEL682s1ktXL0HgqX76f6gaVGkGnVZlBbm1zd0v4Bz8MFF2GGhoX9rvfq3KSQHubFHwa6w6/Q==}
@@ -6570,12 +6570,12 @@ snapshots:
 
   '@swc/helpers@0.5.24': {}
 
-  '@tabler/icons-svelte@3.53.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
+  '@tabler/icons-svelte@3.55.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
     dependencies:
-      '@tabler/icons': 3.53.0
+      '@tabler/icons': 3.55.0
       svelte: 5.60.2(@typescript-eslint/types@8.74.0)
 
-  '@tabler/icons@3.53.0': {}
+  '@tabler/icons@3.55.0': {}
 
   '@tailwindcss/node@4.3.5':
     dependencies:
@@ -6666,12 +6666,12 @@ snapshots:
       - eslint-import-resolver-webpack
       - supports-color
 
-  '@tanstack/svelte-virtual@3.13.54(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
+  '@tanstack/svelte-virtual@3.13.58(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
     dependencies:
-      '@tanstack/virtual-core': 3.19.13
+      '@tanstack/virtual-core': 3.19.17
       svelte: 5.60.2(@typescript-eslint/types@8.74.0)
 
-  '@tanstack/virtual-core@3.19.13': {}
+  '@tanstack/virtual-core@3.19.17': {}
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     dependencies:
