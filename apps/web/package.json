@@ -14,7 +14,7 @@
     "typecheck:watch": "svelte-kit sync && paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide --emit-ts-declarations && svelte-check --tsconfig ./tsconfig.json --watch"
   },
   "devDependencies": {
-    "@inlang/paraglide-js": "3.3.0",
+    "@inlang/paraglide-js": "3.5.1",
     "@internationalized/date": "3.12.4",
     "@repo/eslint-config": "workspace:*",
     "@repo/tsconfig": "workspace:*",
@@ -35,7 +35,7 @@
     "vite-plugin-pwa": "2.0.0",
     "vite-plugin-static-copy": "4.1.1",
     "workbox-window": "7.4.1",
-    "wrangler": "4.171.0"
+    "wrangler": "4.173.1"
   },
   "dependencies": {
     "@fontsource-variable/ibm-plex-sans": "5.3.0",
