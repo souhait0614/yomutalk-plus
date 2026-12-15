@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/souhait0614/yomutalk-plus/compare/api-v1.0.2...api-v1.0.3) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update npm production dependencies (non-major) ([#116](https://github.com/souhait0614/yomutalk-plus/issues/116)) ([a1f928f](https://github.com/souhait0614/yomutalk-plus/commit/a1f928fe402336dfa03f43546299221d89972571))
+
 ## [1.0.2](https://github.com/souhait0614/yomutalk-plus/compare/api-v1.0.1...api-v1.0.2) (2026-11-30)
 
 
