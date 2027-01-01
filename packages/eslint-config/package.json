@@ -17,12 +17,12 @@
     "@repo/tsconfig": "workspace:*",
     "@taiyme/eslint-config": "1.0.1",
     "@types/node": "catalog:",
-    "@typescript-eslint/parser": "8.75.0",
+    "@typescript-eslint/parser": "8.79.0",
     "eslint": "catalog:",
     "eslint-config-flat-gitignore": "2.4.0",
     "eslint-plugin-better-tailwindcss": "catalog:",
     "eslint-plugin-svelte": "catalog:",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "jiti": "catalog:",
     "typescript": "catalog:"
   }
