@@ -4,6 +4,7 @@ packages:
   - 'packages/*'
 overrides:
   eslint-plugin-unused-imports: 4.4.1
+  typescript-eslint: 8.79.0
 catalog:
   '@types/node': 26.6.12
   eslint: 10.17.0
@@ -11,7 +12,7 @@ catalog:
   eslint-plugin-svelte: 3.24.1
   jiti: 2.7.0
   typescript: 6.0.3
-  vite: 8.4.2
+  vite: 8.4.6
 allowBuilds:
   esbuild: true
   lefthook: true

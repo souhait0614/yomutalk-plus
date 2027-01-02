@@ -1,6 +1,6 @@
 {
   "name": "@repo/api",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "private": true,
   "exports": {
@@ -13,7 +13,7 @@
     "lint:fix": "eslint --cache --fix ."
   },
   "dependencies": {
-    "hono": "4.13.24",
+    "hono": "5.0.6",
     "valibot": "1.6.0"
   },
   "devDependencies": {
