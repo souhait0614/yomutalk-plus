@@ -32,8 +32,8 @@
     "concurrently": "10.1.0",
     "eslint": "catalog:",
     "jiti": "catalog:",
-    "lefthook": "2.3.2",
-    "turbo": "2.11.14",
+    "lefthook": "2.3.3",
+    "turbo": "2.11.18",
     "typescript": "catalog:"
   },
   "packageManager": "pnpm@12.31.0"
